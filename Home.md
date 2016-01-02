@@ -1,5 +1,7 @@
 # Welcome to the ThermoControl_DDorch wiki!
 
+![Photo of the project](https://github.com/DDorch/ThermoControl_DDorch/blob/master/photo_bb.jpg)
+
 The aim of this project is to regulate an indoor temperature using ventilation with outdoor temperature. The program control if the temperature is favourable and run the fan consequently. The controller offers several options such as:
 * definition of the target indoor temperature
 * definition of the minimum difference of indoor-outdoor temperature to fan
