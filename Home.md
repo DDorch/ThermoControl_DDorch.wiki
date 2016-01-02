@@ -9,5 +9,5 @@ The aim of this project is to regulate an indoor temperature using ventilation w
 * statistics reporting
 
 The repository hosts the source code of the project and in this wiki, you will find:
-* User manual 
-* Hardware description
+* [[User manual|user_manual]] 
+* [[Hardware description|hardware]]
