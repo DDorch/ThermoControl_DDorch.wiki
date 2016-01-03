@@ -11,3 +11,4 @@ Le but de ce projet Arduino est de réguler la température d'une pièce (ici, u
 Le dépôt git héberge le code source pour l'Arduino Uno. Dans ce wiki, vous trouverez:
 * [[Le manuel utilisateur|user_manual_fr]] 
 * [[La description du matériel (en anglais)|hardware]]
+* [[Remerciements / références|acknowledgements]]
