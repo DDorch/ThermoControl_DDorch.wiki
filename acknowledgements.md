@@ -1,6 +1,6 @@
 # Acknowledgements / References
 
-I want to particularly thanks the contributors of all the references below that help me for this project:
+I want to particularly thanks the contributors of all the references below that helped me in this project:
 
 * Solving millis rollover for multitasking: http://playground.arduino.cc/Code/TimingRollover
 * Use LM35 sensor with 1.1V reference: http://playground.arduino.cc/Main/LM35HigherResolution
