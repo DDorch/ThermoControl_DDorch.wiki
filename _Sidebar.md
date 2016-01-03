@@ -6,4 +6,4 @@
 **[Version française](Home_fr)**
 
 * [Accueil](Home_fr)
-* Manuel utilisateur(user_manual_fr)
+* [Manuel utilisateur](user_manual_fr)
