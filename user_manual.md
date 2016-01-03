@@ -27,7 +27,9 @@ At Start up, the controller take few seconds to initialise the temperature senso
 
 To wake up the LCD display, simply press one of the three buttons.
 
-## Mode description
+## Modes description
+
+By pressing the "Mode" button, the controller allows to do several things described below.
 
 ### Display current temperature
 
