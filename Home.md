@@ -11,4 +11,4 @@ The aim of this Arduino project is to regulate an indoor temperature using venti
 The repository hosts the source code of the project and in this wiki, you will find:
 * [[User manual|user_manual]] 
 * [[Hardware description|hardware]]
-* [[Acknowledgments|acknowledgements]]
+* [[Acknowledgments|acknowledgments]]
