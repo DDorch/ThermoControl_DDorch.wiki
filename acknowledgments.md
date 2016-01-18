@@ -1,4 +1,4 @@
-# Acknowledgements / References
+# Acknowledgments / References
 
 I want to particularly thanks the contributors of all the references below that helped me in this project:
 
